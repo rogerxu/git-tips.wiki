@@ -1,0 +1,25 @@
+## Resources
+
+[GitLab vs GitHub](https://about.gitlab.com/comparison/#gitlab-vs-github)
+
+## Comparison
+
+### 1. Multiple authentication Levels
+
+### 2. Group-level milestones
+
+### 3. Attachments in issues
+
+### 4. Innersourcing
+
+### 5. Work-in-Progress Protection
+
+### 6. Large open source projects
+
+### 7. Powerful Issue Tracker
+
+### 8. Search through Commits
+
+### 9. Don't take our word for it.
+
+Agilob contributed a [great article about why you should choose GitLab for your next open source project](https://www.b.agilob.net/choose-gitlab-for-your-next-project/).

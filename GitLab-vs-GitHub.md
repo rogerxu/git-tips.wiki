@@ -4,6 +4,22 @@
 
 ## Comparison
 
+### Issues
+
+| Item            | GitHub | GitLab |
+| --------------- | -------| -------|
+| Issue Template  | X      | X      |
+| Issue Vote      |        | X      |
+
+### Snippets
+
+| Item            | GitHub | GitLab |
+| --------------- | -------| -------|
+| Private         | X      | X      |
+| Version Control | X      |        |
+| Multiple Files  | X      |        |
+
+
 ### 1. Multiple authentication Levels
 
 ### 2. Group-level milestones

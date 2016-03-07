@@ -6,12 +6,13 @@
 
 ### Issues
 
-| Item           | GitHub | GitLab |
-| -------------- | -------| -------|
-| Issue Template | X      | X      |
-| Issue Vote     |        | X      |
-| Attach Images  | X      | X      |
-| Attach Others  |        | X      |
+| Item              | GitHub | GitLab |
+| ----------------- | -------| -------|
+| Issue Template    | X      | X      |
+| Issue Vote        |        | X      |
+| Attach Images     | X      | X      |
+| Attach Others     |        | X      |
+| Predefined Labels | X      |        |
 
 ### Wiki
 

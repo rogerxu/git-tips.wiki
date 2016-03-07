@@ -10,7 +10,7 @@
 | --------------- | -------| -------|
 | Issue Template  | X      | X      |
 | Issue Vote      |        | X      |
-| Attachments     |        | X      |
+| Attachments     | X      | X      |
 
 ### Wiki
 

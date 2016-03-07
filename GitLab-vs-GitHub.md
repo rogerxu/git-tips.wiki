@@ -11,6 +11,12 @@
 | Issue Template  | X      | X      |
 | Issue Vote      |        | X      |
 
+### Wiki
+
+| Item            | GitHub | GitLab |
+| --------------- | -------| -------|
+| Version Control | X      | X      |
+
 ### Snippets
 
 | Item            | GitHub | GitLab |

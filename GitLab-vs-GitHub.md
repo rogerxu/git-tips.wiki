@@ -63,3 +63,4 @@ GitHub Gist
 
 - Draft - GitLab private wiki
 - Finalize - GitHub git-tips wiki
+- Publish - GitHub pages with images

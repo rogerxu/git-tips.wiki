@@ -16,9 +16,11 @@
 
 ### Wiki
 
-| Item            | GitHub | GitLab |
-| --------------- | -------| -------|
-| Version Control | X      | X      |
+| Item             | GitHub | GitLab |
+| ---------------- | -------| -------|
+| Version Control  | X      | X      |
+| Multiple Formats | X      |        |
+| Writing Tools    | X      |        |
 
 ### Snippets
 

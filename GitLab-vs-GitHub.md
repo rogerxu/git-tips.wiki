@@ -61,5 +61,5 @@ GitHub Gist
 
 ### Posts
 
-Draft - GitLab private snippet
-Finalize - GitHub git-tips wiki
+- Draft - GitLab private snippet
+- Finalize - GitHub git-tips wiki

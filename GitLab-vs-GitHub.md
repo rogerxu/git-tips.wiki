@@ -52,3 +52,14 @@ GitLab not only allows you to search through code, but also searches through you
 ### 9. Don't take our word for it.
 
 Agilob contributed a [great article about why you should choose GitLab for your next open source project](https://www.b.agilob.net/choose-gitlab-for-your-next-project/).
+
+## Usage
+
+### Code Snippets
+
+GitHub Gist
+
+### Posts
+
+Draft - GitLab private snippet
+Finalize - GitHub git-tips wiki

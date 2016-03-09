@@ -20,6 +20,7 @@
 | ---------------- | -------| -------|
 | Version Control  | X      | X      |
 | Multiple Formats | X      |        |
+| Rename Page      | X      |        |
 | Writing Tools    | X      |        |
 
 ### Snippets

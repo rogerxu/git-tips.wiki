@@ -22,6 +22,7 @@
 | Multiple Formats | X      |        |
 | Rename Page      | X      |        |
 | Writing Tools    | X      |        |
+| Attachments      |        | X      |
 
 ### Snippets
 

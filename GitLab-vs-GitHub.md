@@ -13,6 +13,7 @@
 | Attach Images     | X      | X      |
 | Attach Others     |        | X      |
 | Predefined Labels | X      |        |
+| Task List         | X      | X      |
 
 ### Wiki
 
@@ -23,6 +24,7 @@
 | Rename Page      | X      |        |
 | Writing Tools    | X      |        |
 | Attachments      |        | X      |
+| Task List        | X      | X      |
 
 ### Snippets
 

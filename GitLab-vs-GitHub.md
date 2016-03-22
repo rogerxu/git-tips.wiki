@@ -14,6 +14,7 @@
 | Attach Others     |        | X      |
 | Predefined Labels | X      |        |
 | Task List         | X      | X      |
+| Ordered Task List |        | X      |
 
 ### Wiki
 

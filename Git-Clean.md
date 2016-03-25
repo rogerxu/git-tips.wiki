@@ -1,4 +1,6 @@
-`git clean` - Remove untracked files from the working tree
+## git-diff
+
+Remove untracked files from the working tree
 
 ```sh
 git clean -f -d

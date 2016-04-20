@@ -21,3 +21,15 @@ Often changes that together implement a feature or a user story are group by a t
 Assigning a topic to a change can be done in the change screen.
 
 It is also possible to set a topic on push.
+
+## Access Rights
+
+### References
+
+Access rights in Gerrit are assigned on references (aka refs). Refs in Git exist in different namespaces, e.g. all branches normally exist under `refs/heads/` and all tags under `refs/tags/`. In addition there are a number of special refs and magic refs.
+
+Access rights can be assigned on a concrete ref, e.g. `refs/heads/master` but also on ref patterns and regular expressions for ref names.
+
+A ref pattern ends with `/*` and describes a complete ref name namespace, e.g. access rights assigned on `refs/heads/*` apply to all branches.
+
+Regular expressions must start with `^`, e.g. access rights assigned on `^refs/heads/rel-.*` would apply to all `rel-*` branches.

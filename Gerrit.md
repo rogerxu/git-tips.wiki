@@ -11,3 +11,13 @@ The Change-Id is important for Gerrit to know whether a commit that is pushed fo
 Amending and rebasing a commit preserves the Change-Id so that the new commit automatically becomes a new patch set of the existing change, when it is pushed for review.
 
 Change-Ids are unique for a branch of a project. E.g. commits that fix the same issue in different branches should have the same Change-Id, which happens automatically if a commit is cherry-picked to another branch. This way you can search by the Change-Id in the Gerrit web UI to find a fix in all branches.
+
+### Using Topics
+
+Changes can be grouped by topics. This is useful because it allows you to easily find related changes by using the topic search operator. Also on the change screen changes with the same topic are displayed so that you can easily navigate between them.
+
+Often changes that together implement a feature or a user story are group by a topic.
+
+Assigning a topic to a change can be done in the change screen.
+
+It is also possible to set a topic on push.

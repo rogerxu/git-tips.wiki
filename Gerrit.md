@@ -33,3 +33,7 @@ Access rights can be assigned on a concrete ref, e.g. `refs/heads/master` but al
 A ref pattern ends with `/*` and describes a complete ref name namespace, e.g. access rights assigned on `refs/heads/*` apply to all branches.
 
 Regular expressions must start with `^`, e.g. access rights assigned on `^refs/heads/rel-.*` would apply to all `rel-*` branches.
+
+### Push Merge Commit
+
+The reference name connected to a `Push Merge Commit` entry must always be prefixed with `refs/for/`, for example `refs/for/refs/heads/BRANCH`. This applies even for an entry that complements a `Push` entry for `refs/heads/BRANCH` that allows direct pushes of non-merge commits, and the intention of the `Push Merge Commit` entry is to allow direct pushes of merge commits.

@@ -2,9 +2,11 @@
 
 ### [GitHub pull request builder plugin](https://wiki.jenkins-ci.org/display/JENKINS/GitHub+pull+request+builder+plugin)
 
+[Setup Jenkins GitHub pull request builder plugin · gitbucket/gitbucket Wiki](https://github.com/gitbucket/gitbucket/wiki/Setup-Jenkins-GitHub-pull-request-builder-plugin)
+
 #### Configuration
 
-Go to "Manage Jenkins" > "Configure System" > "GitHub pull requests builder" section.
+Go to "Manage Jenkins" > "Configure System" > "GitHub Pull Request Builder" section.
 
 - GitHub Auth
   - GitHub Server API URL: https://api.github.com
@@ -16,6 +18,8 @@ Go to "Manage Jenkins" > "Configure System" > "GitHub pull requests builder" sec
 - Application Setup
   - Update commit status during build
     - Commit Status Context: `jenkins`
+
+### Jenkins Job
 
 #### General
 

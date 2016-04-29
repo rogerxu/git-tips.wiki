@@ -1,3 +1,8 @@
+## Resources
+
+- [GitHub and Jenkins integration](http://jakubstas.com/github-and-jenkins-integration)
+- [GitHub and Jenkins pull request checking](http://jakubstas.com/github-and-jenkins-pull-request-checking)
+
 ## Jenkins
 
 ### [GitHub pull request builder plugin](https://wiki.jenkins-ci.org/display/JENKINS/GitHub+pull+request+builder+plugin)

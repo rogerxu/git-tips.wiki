@@ -4,12 +4,26 @@
 
 ## Comparison
 
+### Branches
+
+| Item               | GitHub | GitLab |
+| ------------------ | -------| -------|
+| Protected Branches | X      |        |
+
+### Merge Requests
+
+| Item               | GitHub | GitLab |
+| ------------------ | -------| -------|
+| Code Review        | X      | X      |
+| Required Status    | X      |        |
+| Merge Option       | X      | X      |
+
 ### Issues
 
 | Item              | GitHub | GitLab |
 | ----------------- | -------| -------|
 | Issue Template    | X      | X      |
-| Issue Vote        |        | X      |
+| Issue Vote        | X      | X      |
 | Attach Images     | X      | X      |
 | Attach Others     |        | X      |
 | Predefined Labels | X      |        |

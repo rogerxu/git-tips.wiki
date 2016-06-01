@@ -2,12 +2,19 @@
 
 - [GitHub and Jenkins integration](http://jakubstas.com/github-and-jenkins-integration)
 - [GitHub and Jenkins pull request checking](http://jakubstas.com/github-and-jenkins-pull-request-checking)
+- [jenkinsci/ghprb-plugin: github pull requests builder plugin for Jenkins](https://github.com/jenkinsci/ghprb-plugin)
 
 ## Jenkins
 
 ### [GitHub pull request builder plugin](https://wiki.jenkins-ci.org/display/JENKINS/GitHub+pull+request+builder+plugin)
 
 [Setup Jenkins GitHub pull request builder plugin · gitbucket/gitbucket Wiki](https://github.com/gitbucket/gitbucket/wiki/Setup-Jenkins-GitHub-pull-request-builder-plugin)
+
+When a new pull request is opened in the project and the author of the pull request isn't whitelisted, builder will ask `Can one of the admins verify this patch?`. One of the admins can comment `ok to test` to accept this pull request for testing, `test this please` for one time test run and `add to whitelist` to add the author to the whitelist.
+
+If an author of a pull request is whitelisted, adding a new pull request or new commit to an existing pull request will start a new build.
+
+A new build can also be started with a comment: `retest this please`.
 
 #### Configuration
 

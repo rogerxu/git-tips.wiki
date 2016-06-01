@@ -6,3 +6,4 @@ Repository > Settings > Branches > Protected branches
       - [ ] Include administrators
       - [x] Require branches to be up to date before merging
     - [x] Restrict who can push to this branch
+      - Organization and repository administrators

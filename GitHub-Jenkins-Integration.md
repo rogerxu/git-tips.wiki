@@ -22,7 +22,7 @@ A new build can also be started with a comment: `retest this please`.
 Go to "Manage Jenkins" > "Configure System" > "GitHub Pull Request Builder" section.
 
 - GitHub Auth
-  - GitHub Server API URL: https://api.github.com
+  - GitHub Server API URL: `https://api.github.com`
   - Credentials: some text (github.com)
 - [x] Use comments to report results when updating commit status fails
 - [x] Use comments to report intermediate phases: triggered et al
@@ -37,7 +37,7 @@ Go to "Manage Jenkins" > "Configure System" > "GitHub Pull Request Builder" sect
 #### General
 
 - GitHub project
-  - Project url: `https://github.com/rogerxu/helloworld/`
+  - Project url: `https://github.com/rogerxu/helloworld`
 
 #### Source Code Management
 

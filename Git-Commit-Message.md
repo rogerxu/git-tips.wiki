@@ -59,6 +59,7 @@ Mandatory. Less than 5 characters.
 - Begin with verb. e.g., "change".
 - The first letter should be lower case.
 - No period (.) in the end
+
 ## Commit Message Usage
 
 ### One line for each commit

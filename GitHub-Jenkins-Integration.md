@@ -57,6 +57,9 @@ Go to "Manage Jenkins" > "Configure System" > "GitHub Pull Request Builder" sect
   - Admin list: `rogerxu`
   - [ ] Use github hooks for build triggering
   - Crontab line: `H/5 * * * *`
+  - White list:
+  - List of organizations. Their members will be whitelisted.: `rogerxu-org`
+  - [ ] Build every pull request automatically without asking (Dangerous!).
   - Whitelist Target Branches: `master`
 
 ## GitHub

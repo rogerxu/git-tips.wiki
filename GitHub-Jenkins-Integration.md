@@ -2,11 +2,12 @@
 
 - [GitHub and Jenkins integration](http://jakubstas.com/github-and-jenkins-integration)
 - [GitHub and Jenkins pull request checking](http://jakubstas.com/github-and-jenkins-pull-request-checking)
-- [jenkinsci/ghprb-plugin: github pull requests builder plugin for Jenkins](https://github.com/jenkinsci/ghprb-plugin)
 
 ## Jenkins
 
 ### [GitHub pull request builder plugin](https://wiki.jenkins-ci.org/display/JENKINS/GitHub+pull+request+builder+plugin)
+
+[jenkinsci/ghprb-plugin: github pull requests builder plugin for Jenkins](https://github.com/jenkinsci/ghprb-plugin)
 
 [Setup Jenkins GitHub pull request builder plugin · gitbucket/gitbucket Wiki](https://github.com/gitbucket/gitbucket/wiki/Setup-Jenkins-GitHub-pull-request-builder-plugin)
 

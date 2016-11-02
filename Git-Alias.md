@@ -59,13 +59,13 @@ ll
 alias.ll=log --pretty=format:"%C(yellow)%h %Cgreen%ai%Cred%d %Creset%s %Cblue[%cn]" --decorate --numstat
 ```
 
-Find file
+Find File
 
 ```sh
 alias.f=!git ls-files | grep -i
 ```
 
-Search in files
+Find in Files
 
 ```sh
 alias.gr=grep -Ii

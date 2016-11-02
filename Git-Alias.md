@@ -26,3 +26,47 @@ Run this command
 ```sh
 $ git cleanup
 ```
+
+## Alias
+
+Graphic log
+
+```sh
+alias.logg=log --oneline --decorate --graph --all
+```
+
+Checkout
+
+```sh
+alias.co=checkout
+```
+
+Cleanup
+
+```sh
+alias.cleanup=fetch --prune origin
+```
+
+ls
+
+```sh
+alias.ls=log --pretty=format:"%C(yellow)%h %Cgreen%ai%Cred%d %Creset%s %Cblue[%cn]" --decorate
+```
+
+ll
+
+```sh
+alias.ll=log --pretty=format:"%C(yellow)%h %Cgreen%ai%Cred%d %Creset%s %Cblue[%cn]" --decorate --numstat
+```
+
+Find file
+
+```sh
+alias.f=!git ls-files | grep -i
+```
+
+Search in files
+
+```sh
+alias.gr=grep -Ii
+```
